@@ -1,0 +1,104 @@
+:root {
+    --blue: #003673;
+    --ligt-blue: rgb(37, 37, 255);
+    --pink: rgb(255, 134, 154);
+    --light-pink: rgb(255, 212, 219);
+    --green: green;
+    --light-green: rgb(85, 255, 85);
+    --orange: orange;
+    --light-orange: rgb(255, 210, 125);
+    --yellow: yellow;
+    --light-yellow: rgb(255, 255, 169);
+}
+
+.title {
+    width: 400px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.title-blue {
+    color: var(--blue);
+    border: 2px solid var(--blue);
+    background-color: var(--light-blue);
+}
+
+.title-pink {
+    color: var(--pink);
+    border: 2px solid var(--pink);
+    background-color: var(--light-pink);
+}
+
+.title-green {
+    color: var(--green);
+    border: 2px solid var(--green);
+    background-color: var(--light-green);
+}
+
+.title-orange {
+    color: var(--orange);
+    border: 2px solid var(--orange);
+    background-color: var(--light-orange);
+}
+
+.title-yellow {
+    color: var(--yellow);
+    border: 2px solid var(--yellow);
+    background-color: var(--light-yellow);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --blue: #003673;
+        --ligt-blue: rgb(37, 37, 255);
+        --pink: rgb(255, 134, 154);
+        --light-pink: rgb(255, 212, 219);
+        --green: green;
+        --light-green: rgb(85, 255, 85);
+        --orange: orange;
+        --light-orange: rgb(255, 210, 125);
+        --yellow: yellow;
+        --light-yellow: rgb(255, 255, 169);
+    }
+
+    .title {
+        width: 400px;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .title-blue {
+        color: var(--light-blue);
+        border: 2px solid var(--light-blue);
+        background-color: var(--blue);
+    }
+
+    .title-pink {
+        color: var(--ligh-pink);
+        border: 2px solid var(--light-pink);
+        background-color: var(--pink);
+    }
+
+    .title-green {
+        color: var(--light-green);
+        border: 2px solid var(--light-green);
+        background-color: var(--green);
+    }
+
+    .title-orange {
+        color: var(--light-green);
+        border: 2px solid var(--ligh-orange);
+        background-color: var(--orange);
+    }
+
+    .title-yellow {
+        color: var(--light-yellow);
+        border: 2px solid var(--light-yellow);
+        background-color: var(--yellow);
+    }
+
+}
+
+html {
+    color-scheme: dark light;
+}

@@ -1,0 +1,20 @@
+:root {
+    --bg: #ffffff;
+    --fg: #282828;
+}
+
+/* .hello {
+    color: var(--fg);
+    background-color: var(--bg);
+} */
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #282828;
+        --bg: #ffffff;
+    }    
+}
+
+html {
+    color-scheme: dark light;
+}
